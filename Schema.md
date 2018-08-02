@@ -68,3 +68,13 @@
 | `photo_id`       | integer   | not null, foreign key, indexed |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
+
+## `taggings`
+
+| Column Name      | Data Type | Details                        |
+| ---------------- | --------- | ------------------------------ |
+| `id`             | integer   | not null, primary key          |
+| `tag_id`         | integer   | not null, foreign key, indexed |
+| `photo_id`       | integer   | not null, foreign key, indexed |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
