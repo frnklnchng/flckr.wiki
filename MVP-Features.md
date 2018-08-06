@@ -1,4 +1,4 @@
-### User Experience (UX)
+### 0. User Experience (UX)
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the features
