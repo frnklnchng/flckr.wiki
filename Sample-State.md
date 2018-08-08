@@ -22,15 +22,15 @@
         id: 1,
         username: "porter"
         profileImgUrl: 'porter.jpg',
-        photos: [1],
-        albums: [1]
+        photoIds: [1],
+        albumIds: [1]
       },
       2: {
         id: 2,
         username: "virtual_self"
         profileImgUrl: 'virtual_self.jpg',
-        photos: [2],
-        albums: [2]
+        photoIds: [2],
+        albumIds: [2]
       }
     },
     comments: {
@@ -63,14 +63,14 @@
         title: "worlds",
         description: "now please, see what I see",
         ownerId: 1,
-        photos: [1]
+        photoIds: [1]
       },
       2: {
         id: 2,
         title: "virtual_self",
         description: "angel voices",
         ownerId: 2,
-        photos: [2]
+        photoIds: [2]
       }
     }
   },
