@@ -9,7 +9,7 @@
 | `session_token`  | string    | not null, indexed, unique      |
 | `first_name`     | string    | not null                       |
 | `last_name`      | string    | not null                       |
-| `profile_url`    | string    | optional                       |
+| `profile_url`    | string    | not null, default: "black.jpg" |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
@@ -25,7 +25,6 @@
 | `title`          | string    | not null                       |
 | `description`    | text      | optional                       |
 | `user_id`        | integer   | not null, foreign key, indexed |
-| `photo_url`      | string    | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
@@ -40,7 +39,7 @@
 | `title`          | string    | not null, indexed              |
 | `description`    | text      | optional                       |
 | `user_id`        | integer   | not null, foreign key, indexed |
-| `cover_url`      | string    | optional                       |
+| `cover_url`      | string    | not null, default: "black.jpg" |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
