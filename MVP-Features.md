@@ -1,3 +1,5 @@
+**Flicker** is an online photo management and sharing application. **Flicker** is a clone of the popular photo sharing website, _Flickr_, and will implement many of its features.
+
 ## 0. User Experience (UX)
   * Adequate styling
   * Smooth, bug-free navigation
