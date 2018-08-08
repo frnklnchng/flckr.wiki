@@ -8,7 +8,7 @@
 * `GET /api/users/:id` - Retrieve user by `id`
 
 ### `session`
-* `GET /api/session` - Login account
+* `POST /api/session` - Login account
 * `DELETE /api/session` - Logout account
 
 ### `photos`
@@ -23,14 +23,13 @@
 * `GET /api/albums/:id` - Retrieve album by `id`
 * `POST /api/albums` - Create an album
 * `PATCH /api/albums/:id` - Retrieve album by `id`
-* `DELETE /api/albums/:id` - Retrieve album by `id`
+* `DELETE /api/albums/:id` - Delete album by `id`
 
 ### `comments`
-* `GET /api/comments` - Retrieve all comments on a photo
-* `POST /api/comments` - Create a comment on a photo
+* `POST /api/photos/:id/comments` - Create a comment on a photo
 * `PATCH /api/comments/:id` - Edit a comment on a photo
-* `DELETE /api/comments` - Delete a comment on photo
+* `DELETE /api/comments/:id` - Delete a comment on photo
 
-### `tags`
+### `taggings`
 * `POST /api/tags` - Create a tag on a photo
 * `DELETE /api/tags` - Delete a tag on a photo
