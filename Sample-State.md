@@ -1,6 +1,22 @@
 ```js
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "porter"
+        profileImgUrl: 'porter.jpg',
+        photoIds: [1],
+        albumIds: [1]
+      },
+      2: {
+        id: 2,
+        username: "virtual_self"
+        profileImgUrl: 'virtual_self.jpg',
+        photoIds: [2],
+        albumIds: [2]
+      }
+    },
     photos: {
       1: {
         id: 1,
@@ -17,20 +33,30 @@
         ownerId: 1
       }
     },
-    users: {
+    albums {
       1: {
         id: 1,
-        username: "porter"
-        profileImgUrl: 'porter.jpg',
-        photoIds: [1],
-        albumIds: [1]
+        title: "worlds",
+        description: "now please, see what I see",
+        ownerId: 1,
+        photoIds: [1]
       },
       2: {
         id: 2,
-        username: "virtual_self"
-        profileImgUrl: 'virtual_self.jpg',
-        photoIds: [2],
-        albumIds: [2]
+        title: "virtual_self",
+        description: "angel voices",
+        ownerId: 2,
+        photoIds: [2]
+      }
+    },
+    albumPhotos: {
+      1: {
+        albumId: 1,
+        photoId: 1
+      },
+      2: {
+        albumId: 2,
+        photoId: 2
       }
     },
     comments: {
@@ -57,20 +83,14 @@
         name: "virtual"
       }
     },
-    albums {
+    taggings: {
       1: {
-        id: 1,
-        title: "worlds",
-        description: "now please, see what I see",
-        ownerId: 1,
-        photoIds: [1]
+        tagId: 1,
+        photoId: 1
       },
       2: {
-        id: 2,
-        title: "virtual_self",
-        description: "angel voices",
-        ownerId: 2,
-        photoIds: [2]
+        tagId: 2,
+        photoId: 2
       }
     }
   },
