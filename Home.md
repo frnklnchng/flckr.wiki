@@ -1,4 +1,4 @@
-Welcome to the **Flicker** wiki!
+Welcome to the **Flckr** wiki!
 
 Feel free to browse the contents of this wiki - it will be consistently revised.
 
