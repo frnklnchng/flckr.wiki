@@ -2,7 +2,7 @@ Welcome to the **Flckr** wiki!
 
 Feel free to browse the contents of this wiki - it will be consistently revised.
 
-[Flckr Live](#)
+[Flckr Live](https://flckr.herokuapp.com/)
 
 - [MVP Features](mvp-features)
 - [Schema](schema)
