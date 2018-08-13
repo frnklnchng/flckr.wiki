@@ -2,7 +2,7 @@ Welcome to the **Flckr** wiki!
 
 Feel free to browse the contents of this wiki - it will be consistently revised.
 
-[Flicker Live](#)
+[Flckr Live](#)
 
 - [MVP Features](mvp-features)
 - [Schema](schema)
