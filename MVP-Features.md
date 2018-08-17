@@ -11,7 +11,6 @@
   * Users are able to 'guest login' to demo features.
 ## 3. Photos (2 days)
   * Users are able to upload and view photos
-  * Users are able to have profile and/or cover photos
   * Users are able to edit and delete photos
 ## 4. Albums (2 days)
   * Users are able to create photo albums and add photos to the respective album(s)
